@@ -113,6 +113,12 @@ Chromium 的 LevelDB 里也有副本，但格式是 snappy 压缩，不如内存
   由此产生的后果（封号、额度、法律责任）由使用者承担。
 - 仓库里不含任何真实令牌、账号、邮箱；`token.txt` 已在 `.gitignore` 里。
 
+## 配套项目
+
+取到令牌后想直接在手机上跑一个能读写文件、执行 shell 的 agent，可以看
+[forge-agent](https://github.com/CRTNET8866/forge-agent)：把 `token.txt` 推到
+`/sdcard/Download/wb-token.txt`，App 启动会自动导入并删掉文件。
+
 ## License
 
 MIT，见 `LICENSE`。
