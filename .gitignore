@@ -1,0 +1,8 @@
+# 采集到的令牌（永远不要提交）
+token.txt
+tokens-found.txt
+*.token
+*.jwt
+
+# 运行产物
+*.log
