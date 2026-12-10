@@ -1,6 +1,6 @@
 # WorkBuddy Token Tool
 
-[![支持作者](https://img.shields.io/badge/支持作者-来%20KE1%20工具站-ff6b6b?style=flat-square)](https://ketool.club/?from=github-token-tool)
+[![支持作者](https://img.shields.io/badge/支持作者-来%20KE1%20工具站-ff6b6b?style=flat-square)](https://ketool.club/support?from=github-token-tool)
 
 > 只读扫描本机客户端（WorkBuddy / 同类 Electron 应用）的进程内存，取出**你自己账号**的
 > access token，供自己的脚本或客户端调用同一账号的接口。
@@ -127,7 +127,7 @@ MIT，见 `LICENSE`。
 
 ## 支持作者
 
-这个项目是 MIT 开源、完全免费的。如果它帮你省了时间，欢迎来 **[KE1 工具站](https://ketool.club/?from=github-token-tool)** 看看 ——
+这个项目是 MIT 开源、完全免费的。如果它帮你省了时间，欢迎来 **[KE1 工具站](https://ketool.club/support?from=github-token-tool)** 看看 ——
 那里有几个我每天在用的工具：教育教学资源下载、琴谱下载、PDF 加水印，免费的直接用，
 付费的按积分算，就当请我喝杯咖啡。
 
